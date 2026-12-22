@@ -43,3 +43,8 @@ compactions.log
 .env
 .env.*
 *.pem
+
+# agent-config gitignore gate
+.claude-mem/
+%SystemDrive%/
+%USERPROFILE%/
